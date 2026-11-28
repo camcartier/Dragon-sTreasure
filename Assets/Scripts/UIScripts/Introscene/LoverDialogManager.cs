@@ -15,6 +15,7 @@ public class LoverDialogManager : DialogBase
     [SerializeField] GameManager gameManager;
     [SerializeField] GameObject dialogPanel;
 
+    
     public int index;
 
     // Start is called before the first frame update
@@ -40,8 +41,12 @@ public class LoverDialogManager : DialogBase
             BlackScreeen(dialogPanel);
             return;
         }
+
+        //audioSource.Stop();
+
         index += 1;
         NextSentence(dialogScriptable.sentences, index, textToDisplay, dialogScriptable.typeSpeed);
-        
+        //audioSource.Play();
+
     }
 }

@@ -13,19 +13,19 @@ MonoBehaviour:
   m_Name: ChosenVampire
   m_EditorClassIdentifier: 
   portraits:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: -608774152, guid: 2a91dff8883003f42937b585f11a9033, type: 3}
+  - {fileID: 1625130308, guid: 75b7320297d8c0a49941c2b3b0d88827, type: 3}
+  - {fileID: 473693706, guid: 2a91dff8883003f42937b585f11a9033, type: 3}
+  - {fileID: -1751508663, guid: 75b7320297d8c0a49941c2b3b0d88827, type: 3}
+  - {fileID: -1852689381, guid: 2a91dff8883003f42937b585f11a9033, type: 3}
+  - {fileID: -481598394, guid: f0eba72dcd0c4124a940cd4a8c43e13e, type: 3}
+  - {fileID: -1186441419, guid: 75b7320297d8c0a49941c2b3b0d88827, type: 3}
+  - {fileID: -608774152, guid: 2a91dff8883003f42937b585f11a9033, type: 3}
+  - {fileID: 1506110187, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
+  - {fileID: -1165357352, guid: f0eba72dcd0c4124a940cd4a8c43e13e, type: 3}
+  - {fileID: -1751508663, guid: 75b7320297d8c0a49941c2b3b0d88827, type: 3}
+  - {fileID: 1158237901, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
+  - {fileID: 1158237901, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
   titles:
   - Vampire
   - Queen

@@ -1099,7 +1099,7 @@ RectTransform:
   - {fileID: 1226801762}
   - {fileID: 2014210067}
   m_Father: {fileID: 977667319}
-  m_RootOrder: 2
+  m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
@@ -1182,6 +1182,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   typeSpeed: 0.025
+  audioSource: {fileID: 1359747854}
 --- !u!1 &117574497
 GameObject:
   m_ObjectHideFlags: 0
@@ -1269,7 +1270,7 @@ RectTransform:
   - {fileID: 2039415964}
   - {fileID: 666460127}
   m_Father: {fileID: 977667319}
-  m_RootOrder: 1
+  m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
@@ -1366,6 +1367,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   typeSpeed: 0.025
+  audioSource: {fileID: 1359747854}
 --- !u!1 &129623644
 GameObject:
   m_ObjectHideFlags: 0
@@ -1477,7 +1479,7 @@ RectTransform:
   - {fileID: 735153420}
   - {fileID: 619708939}
   m_Father: {fileID: 977667319}
-  m_RootOrder: 0
+  m_RootOrder: 13
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -2245,7 +2247,7 @@ RectTransform:
   - {fileID: 1280970033}
   - {fileID: 1693892460}
   m_Father: {fileID: 977667319}
-  m_RootOrder: 13
+  m_RootOrder: 12
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
@@ -2471,7 +2473,7 @@ RectTransform:
   - {fileID: 552182431}
   - {fileID: 1429543999}
   m_Father: {fileID: 977667319}
-  m_RootOrder: 8
+  m_RootOrder: 7
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
@@ -2490,6 +2492,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2087f80e0afd62c458f06eff15b66f82, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  audioSource: {fileID: 1359747854}
   dialogScriptable: {fileID: 11400000, guid: b5150129d3d1a30478911eca6d3434cd, type: 2}
   textToDisplay: {fileID: 1090175451}
   portraitToDisplay: {fileID: 1076096201}
@@ -2712,7 +2715,7 @@ RectTransform:
   - {fileID: 966303881}
   - {fileID: 332053913}
   m_Father: {fileID: 977667319}
-  m_RootOrder: 10
+  m_RootOrder: 9
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
@@ -2731,6 +2734,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2087f80e0afd62c458f06eff15b66f82, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  audioSource: {fileID: 1359747854}
   dialogScriptable: {fileID: 11400000, guid: 683d86a9d95d86842b1e80682d9645cb, type: 2}
   textToDisplay: {fileID: 95942054}
   portraitToDisplay: {fileID: 595703142}
@@ -2953,7 +2957,7 @@ RectTransform:
   - {fileID: 806169746}
   - {fileID: 1957958560}
   m_Father: {fileID: 977667319}
-  m_RootOrder: 3
+  m_RootOrder: 2
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
@@ -3051,6 +3055,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   typeSpeed: 0.025
+  audioSource: {fileID: 1359747854}
 --- !u!1 &332053912
 GameObject:
   m_ObjectHideFlags: 0
@@ -4570,7 +4575,7 @@ RectTransform:
   - {fileID: 796434512}
   - {fileID: 1515771119}
   m_Father: {fileID: 977667319}
-  m_RootOrder: 5
+  m_RootOrder: 4
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
@@ -4589,6 +4594,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2087f80e0afd62c458f06eff15b66f82, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  audioSource: {fileID: 1359747854}
   dialogScriptable: {fileID: 11400000, guid: 42fdca83609092e4d87b55a57af3bf87, type: 2}
   textToDisplay: {fileID: 1250007623}
   portraitToDisplay: {fileID: 915691119}
@@ -6807,7 +6813,7 @@ RectTransform:
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 977667319}
-  m_RootOrder: 4
+  m_RootOrder: 3
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
@@ -9598,7 +9604,7 @@ RectTransform:
   - {fileID: 870946404}
   - {fileID: 450938434}
   m_Father: {fileID: 977667319}
-  m_RootOrder: 9
+  m_RootOrder: 8
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
@@ -9617,6 +9623,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2087f80e0afd62c458f06eff15b66f82, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  audioSource: {fileID: 1359747854}
   dialogScriptable: {fileID: 11400000, guid: 220a3a22e4f38124eb9a2d957480ca48, type: 2}
   textToDisplay: {fileID: 417996513}
   portraitToDisplay: {fileID: 49809931}
@@ -9906,7 +9913,6 @@ RectTransform:
   m_LocalScale: {x: 0, y: 0, z: 0}
   m_ConstrainProportionsScale: 0
   m_Children:
-  - {fileID: 137869427}
   - {fileID: 122174498}
   - {fileID: 114678000}
   - {fileID: 316031544}
@@ -9920,6 +9926,7 @@ RectTransform:
   - {fileID: 1808124086}
   - {fileID: 1555719757}
   - {fileID: 220628133}
+  - {fileID: 137869427}
   m_Father: {fileID: 346934148}
   m_RootOrder: 0
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -12146,7 +12153,7 @@ RectTransform:
   - {fileID: 12798956}
   - {fileID: 996506083}
   m_Father: {fileID: 977667319}
-  m_RootOrder: 6
+  m_RootOrder: 5
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
@@ -12165,6 +12172,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2087f80e0afd62c458f06eff15b66f82, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  audioSource: {fileID: 1359747854}
   dialogScriptable: {fileID: 11400000, guid: b162901ed917db944b4be677dfbc3387, type: 2}
   textToDisplay: {fileID: 693599036}
   portraitToDisplay: {fileID: 255715026}
@@ -13832,6 +13840,134 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1352604248}
   m_CullTransparentMesh: 1
+--- !u!1 &1359747853
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1359747855}
+  - component: {fileID: 1359747854}
+  m_Layer: 0
+  m_Name: TalkingSoundHolder
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &1359747854
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1359747853}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 0}
+  m_audioClip: {fileID: 8300000, guid: a99aab6b8b2621b4bb52b2b6a3edb015, type: 3}
+  m_PlayOnAwake: 0
+  m_Volume: 1
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &1359747855
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1359747853}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 2080720596}
+  m_RootOrder: 0
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1365326258
 GameObject:
   m_ObjectHideFlags: 0
@@ -15374,7 +15510,7 @@ RectTransform:
   - {fileID: 944769059}
   - {fileID: 376821664}
   m_Father: {fileID: 977667319}
-  m_RootOrder: 12
+  m_RootOrder: 11
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
@@ -15393,6 +15529,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2087f80e0afd62c458f06eff15b66f82, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  audioSource: {fileID: 1359747854}
   dialogScriptable: {fileID: 11400000, guid: aa8a4b243c991a2478e6d4852872c2f4, type: 2}
   textToDisplay: {fileID: 955718314}
   portraitToDisplay: {fileID: 1256575621}
@@ -15752,7 +15889,7 @@ RectTransform:
   - {fileID: 142012649}
   - {fileID: 1349724523}
   m_Father: {fileID: 977667319}
-  m_RootOrder: 7
+  m_RootOrder: 6
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
@@ -15771,6 +15908,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2087f80e0afd62c458f06eff15b66f82, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  audioSource: {fileID: 1359747854}
   dialogScriptable: {fileID: 11400000, guid: 5a77361aac50a944f89064d380262920, type: 2}
   textToDisplay: {fileID: 140634947}
   portraitToDisplay: {fileID: 206706785}
@@ -16431,7 +16569,7 @@ RectTransform:
   - {fileID: 747152063}
   - {fileID: 1802607464}
   m_Father: {fileID: 977667319}
-  m_RootOrder: 11
+  m_RootOrder: 10
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
@@ -16450,6 +16588,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2087f80e0afd62c458f06eff15b66f82, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  audioSource: {fileID: 1359747854}
   dialogScriptable: {fileID: 11400000, guid: 6a1dd42e6d1b0d0469ddc2af83c6b589, type: 2}
   textToDisplay: {fileID: 1063407916}
   portraitToDisplay: {fileID: 596588904}
@@ -18501,7 +18640,8 @@ Transform:
   m_LocalPosition: {x: 88.59684, y: 114.922386, z: -0.17515728}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children: []
+  m_Children:
+  - {fileID: 1359747855}
   m_Father: {fileID: 0}
   m_RootOrder: 13
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}

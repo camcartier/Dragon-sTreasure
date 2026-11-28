@@ -14,5 +14,5 @@ public class DialogScriptable : ScriptableObject
 
     public float typeSpeed;
 
-    [SerializeField] AudioSource speakingSound;
+    public  AudioSource speakingSound;
 }

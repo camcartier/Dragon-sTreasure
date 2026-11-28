@@ -79,4 +79,7 @@ public class DialogManager : MonoBehaviour
         dialogToDisplay.text = string.Empty;
         currentCoroutine = typewritterEffect.StartCoroutine(typewritterEffect.DisplayLetters(sentences, index, dialogToDisplay));
     }
+
+
+
 }

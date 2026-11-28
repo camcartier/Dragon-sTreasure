@@ -13,19 +13,19 @@ MonoBehaviour:
   m_Name: ChosenPigeon
   m_EditorClassIdentifier: 
   portraits:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: -1751508663, guid: 75b7320297d8c0a49941c2b3b0d88827, type: 3}
+  - {fileID: -1165357352, guid: f0eba72dcd0c4124a940cd4a8c43e13e, type: 3}
+  - {fileID: 1728719926, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
+  - {fileID: 1576282972, guid: f67c391247d78694d8ff9337a6b04afd, type: 3}
+  - {fileID: 1506110187, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
+  - {fileID: 1646529195, guid: f67c391247d78694d8ff9337a6b04afd, type: 3}
+  - {fileID: 1728719926, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
+  - {fileID: -170507658, guid: f67c391247d78694d8ff9337a6b04afd, type: 3}
+  - {fileID: 1158237901, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
+  - {fileID: -1751508663, guid: 75b7320297d8c0a49941c2b3b0d88827, type: 3}
+  - {fileID: 1506110187, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
+  - {fileID: -1751508663, guid: 75b7320297d8c0a49941c2b3b0d88827, type: 3}
+  - {fileID: 1158237901, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
   titles:
   - Queen
   - Princess

@@ -13,23 +13,23 @@ MonoBehaviour:
   m_Name: ChosenWolf
   m_EditorClassIdentifier: 
   portraits:
-  - {fileID: 0}
+  - {fileID: 201923482, guid: cb7571db4b6816e4da7ab1480ff23c08, type: 3}
   - {fileID: 1728719926, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: -68091167, guid: f0eba72dcd0c4124a940cd4a8c43e13e, type: 3}
+  - {fileID: -570188388, guid: cb7571db4b6816e4da7ab1480ff23c08, type: 3}
   - {fileID: 1158237901, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
-  - {fileID: 0}
+  - {fileID: -68091167, guid: f0eba72dcd0c4124a940cd4a8c43e13e, type: 3}
   - {fileID: 1027140961, guid: 75b7320297d8c0a49941c2b3b0d88827, type: 3}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 1935124376, guid: cb7571db4b6816e4da7ab1480ff23c08, type: 3}
+  - {fileID: -1165357352, guid: f0eba72dcd0c4124a940cd4a8c43e13e, type: 3}
+  - {fileID: -1186441419, guid: 75b7320297d8c0a49941c2b3b0d88827, type: 3}
+  - {fileID: 201923482, guid: cb7571db4b6816e4da7ab1480ff23c08, type: 3}
+  - {fileID: -1165357352, guid: f0eba72dcd0c4124a940cd4a8c43e13e, type: 3}
+  - {fileID: 1099529295, guid: 75b7320297d8c0a49941c2b3b0d88827, type: 3}
   - {fileID: 1506110187, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
-  - {fileID: 0}
+  - {fileID: 1935124376, guid: cb7571db4b6816e4da7ab1480ff23c08, type: 3}
   - {fileID: -1751508663, guid: 75b7320297d8c0a49941c2b3b0d88827, type: 3}
-  - {fileID: 0}
+  - {fileID: 201923482, guid: cb7571db4b6816e4da7ab1480ff23c08, type: 3}
   titles:
   - Wolf
   - Dragon

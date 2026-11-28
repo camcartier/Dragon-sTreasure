@@ -13,15 +13,15 @@ MonoBehaviour:
   m_Name: ChosenGenie
   m_EditorClassIdentifier: 
   portraits:
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
-  - {fileID: 0}
+  - {fileID: 204834309, guid: b0fb68654f4346b439b07052c4790861, type: 3}
+  - {fileID: -1254336914, guid: f0eba72dcd0c4124a940cd4a8c43e13e, type: 3}
+  - {fileID: -1979549266, guid: 75b7320297d8c0a49941c2b3b0d88827, type: 3}
+  - {fileID: 1728719926, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
+  - {fileID: 1819740996, guid: b0fb68654f4346b439b07052c4790861, type: 3}
+  - {fileID: 1506110187, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
+  - {fileID: 981503277, guid: f0eba72dcd0c4124a940cd4a8c43e13e, type: 3}
+  - {fileID: -1751508663, guid: 75b7320297d8c0a49941c2b3b0d88827, type: 3}
+  - {fileID: 1158237901, guid: ac91caeb5b381b342923dc46e1a12cc4, type: 3}
   titles:
   - Genie
   - Princess
