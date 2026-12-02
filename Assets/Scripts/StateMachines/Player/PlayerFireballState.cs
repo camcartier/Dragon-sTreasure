@@ -9,10 +9,6 @@ public class PlayerFireballState : PlayerBaseState
     private float fireballTimerCounter = 0f;
     //private GameObject fireballStartingPoint;
 
-    //private readonly int LVL1_FireballHash = Animator.StringToHash("LVL1_Fireball");
-    //private readonly int LVL2_FireballHash = Animator.StringToHash("LVL2_Fireball");
-    //each for each level
-    //private List<int> listOfFireballHash = new List<int>();
 
     private readonly int NBase_Fireball = Animator.StringToHash("NBase_Fireball");
 
@@ -40,17 +36,49 @@ public class PlayerFireballState : PlayerBaseState
 
         stateMachine.PlayerCoroutinesScript.StartCoroutine(stateMachine.PlayerCoroutinesScript.countingFireballReload());
 
+        Debug.Log(stateMachine.lastMovementDirection);
 
 
-        GameObject.Instantiate(stateMachine.FireballPrefab, new Vector2(stateMachine.fireballStartingPoint.transform.position.x, stateMachine.fireballStartingPoint.transform.position.y), new Quaternion(stateMachine.transform.localRotation.x,
-                                                                                                                                                                                                        stateMachine.transform.localRotation.y,
-                                                                                                                                                                                                        stateMachine.transform.localRotation.z,
-                                                                                                                                                                                                        stateMachine.transform.localRotation.w));
+        if(stateMachine.lastMovementDirection.y > 0)
+        {
+            GameObject.Instantiate(stateMachine.FireballPrefab, new Vector2(stateMachine.fireballStartingPointUp.transform.position.x, stateMachine.fireballStartingPointUp.transform.position.y), UnityEngine.Quaternion.Euler(stateMachine.transform.localRotation.x,
+                                                                                                                                                                                                       stateMachine.transform.localRotation.y,
+                                                                                                                                                                                                       90
+                                                                                                                                                                                                       ));
 
-        GameObject.Instantiate(stateMachine.FireBreathPS, new Vector2(stateMachine.fireballStartingPoint.transform.position.x, stateMachine.fireballStartingPoint.transform.position.y), new Quaternion(stateMachine.transform.localRotation.x,
-                                                                                                                                                                                                        stateMachine.transform.localRotation.y,
-                                                                                                                                                                                                        stateMachine.transform.localRotation.z,
-                                                                                                                                                                                                        stateMachine.transform.localRotation.w));
+            GameObject.Instantiate(stateMachine.FireBreathPS, new Vector2(stateMachine.fireballStartingPointUp.transform.position.x, stateMachine.fireballStartingPointUp.transform.position.y), new Quaternion(stateMachine.transform.localRotation.x,
+                                                                                                                                                                                                            stateMachine.transform.localRotation.y,
+                                                                                                                                                                                                            stateMachine.transform.localRotation.z,
+                                                                                                                                                                                                            stateMachine.transform.localRotation.w));
+
+        }
+        if (stateMachine.lastMovementDirection.y < 0)
+        {
+            GameObject.Instantiate(stateMachine.FireballPrefab, new Vector2(stateMachine.fireballStartingPointDown.transform.position.x, stateMachine.fireballStartingPointDown.transform.position.y), Quaternion.Euler(stateMachine.transform.localRotation.x,
+                                                                                                                                                                                                       stateMachine.transform.localRotation.y,
+                                                                                                                                                                                                       -90
+                                                                                                                                                                                                        ));
+
+            GameObject.Instantiate(stateMachine.FireBreathPS, new Vector2(stateMachine.fireballStartingPointDown.transform.position.x, stateMachine.fireballStartingPointDown.transform.position.y), new Quaternion(stateMachine.transform.localRotation.x,
+                                                                                                                                                                                                            stateMachine.transform.localRotation.y,
+                                                                                                                                                                                                            stateMachine.transform.localRotation.z,
+                                                                                                                                                                                                            stateMachine.transform.localRotation.w));
+
+        }
+        if (stateMachine.lastMovementDirection.y == 0)
+        {
+            GameObject.Instantiate(stateMachine.FireballPrefab, new Vector2(stateMachine.fireballStartingPoint.transform.position.x, stateMachine.fireballStartingPoint.transform.position.y), new Quaternion(stateMachine.transform.localRotation.x,
+                                                                                                                                                                                                       stateMachine.transform.localRotation.y,
+                                                                                                                                                                                                       stateMachine.transform.localRotation.z,
+                                                                                                                                                                                                       stateMachine.transform.localRotation.w));
+
+            GameObject.Instantiate(stateMachine.FireBreathPS, new Vector2(stateMachine.fireballStartingPoint.transform.position.x, stateMachine.fireballStartingPoint.transform.position.y), new Quaternion(stateMachine.transform.localRotation.x,
+                                                                                                                                                                                                            stateMachine.transform.localRotation.y,
+                                                                                                                                                                                                            stateMachine.transform.localRotation.z,
+                                                                                                                                                                                                            stateMachine.transform.localRotation.w));
+
+        }
+
 
     }
     public override void Tick(float deltaTime)

@@ -96,6 +96,9 @@ public class PlayerStateMachine : StateMachine
     [field: SerializeField] public bool canFireball { get; set; }
     [field: SerializeField] public float fireballCooldownCounter { get; set; }
     [field: SerializeField] public GameObject fireballStartingPoint { get; private set; }
+    //[field: SerializeField] public GameObject fireballStartingPointSide { get; private set; }
+    [field: SerializeField] public GameObject fireballStartingPointUp { get; private set; }
+    [field: SerializeField] public GameObject fireballStartingPointDown { get; private set; }
     [field: SerializeField] public GameObject FireballPrefab { get; private set; }
     [field: SerializeField] public GameObject FireBreathPS { get; private set; }
 

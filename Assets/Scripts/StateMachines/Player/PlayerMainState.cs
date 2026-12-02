@@ -45,13 +45,6 @@ public class PlayerMainState : PlayerBaseState
     }
     public override void Tick(float deltaTime)
     {
-        //on ne fait plus de leveling
-        /*
-        if (stateMachine.currentLevelStored != stateMachine.TreasureData.CurrentStep)
-        {
-            stateMachine.SwitchState(new PlayerLevelingUpState(stateMachine));
-        }
-        */
 
         if (!stateMachine.isInvulnerable && stateMachine.isHurt) { stateMachine.SwitchState(new PlayerHurtState(stateMachine)); return; }
 
@@ -64,52 +57,12 @@ public class PlayerMainState : PlayerBaseState
         }
 
 
-        FaceMovementDirecton();
+        FaceMovementDirection();
         stateMachine.rb2D.velocity = movement * stateMachine.PlayerData.movementSpeed;
         //Debug.Log(dashDelayCounter);
 
 
-        /*
-        if (!stateMachine.canDash)
-        {
-            if (stateMachine.dashCooldownCounter < stateMachine.PlayerData.dashDelay)
-            {
-                stateMachine.dashCooldownCounter += Time.deltaTime;
-            }
-            else { stateMachine.canDash = true; }
-        }
 
-        if (!stateMachine.canFireball)
-        {
-            if (stateMachine.fireballCooldownCounter < stateMachine.PlayerData.fireballDelay)
-            {
-                stateMachine.fireballCooldownCounter += Time.deltaTime;
-            }
-            else { stateMachine.canFireball = true; }
-        }
-
-        if (!stateMachine.canRepulse)
-        {
-            if (stateMachine.repulseCooldownCounter < stateMachine.PlayerData.repulseDelay)
-            {
-                stateMachine.repulseCooldownCounter += Time.deltaTime;
-            }
-            else { stateMachine.canRepulse = true; }
-        }
-        */
-
-
-
-
-        /*
-        if (stateMachine.InputReader.Fire.ReadValue<float>() > 0)
-        {
-            Debug.Log("fire continuously");
-
-            //isFiring = true;
-
-        }
-        */
 
 
 
@@ -121,6 +74,8 @@ public class PlayerMainState : PlayerBaseState
         stateMachine.InputReader.BiteEvent -= OnBite;
         stateMachine.InputReader.DashEvent -= OnDash;
         stateMachine.InputReader.RepulseEvent -= OnRepulse;
+
+
 
     }
 
@@ -215,7 +170,7 @@ public class PlayerMainState : PlayerBaseState
     }
 
 
-    private void FaceMovementDirecton()
+    private void FaceMovementDirection()
     {
         if (movement.x == 0) { return; }
 
